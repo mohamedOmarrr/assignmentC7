@@ -83,7 +83,7 @@
 //Part1
 //Q3
     // this[int index] is called an Indexer.
-    //     🔹 Purpose:
+    //    Purpose:
     // An indexer allows an object to be accessed like an array.
     //     It will throw:
     // IndexOutOfRangeException
